@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOGO Product Selector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="widget-container">
+        <div class="widget-card">
+            <!-- Header -->
+            <div class="widget-header">
+                <h1 class="widget-title">YAY! It's BOGO</h1>
+            </div>
+
+            <!-- Pricing Options -->
+            <div class="pricing-options">
+                
+                <!-- Option 1: 1 Unit -->
+                <label class="pricing-option" data-option="1">
+                    <input type="radio" name="quantity" value="1" class="radio-input">
+                    <div class="option-content">
+                        <div class="option-left">
+                            <div class="radio-custom"></div>
+                            <div class="option-info">
+                                <span class="option-quantity">1 Unit</span>
+                                <span class="discount-badge">10% Off</span>
+                            </div>
+                        </div>
+                        <div class="option-right">
+                            <div class="price-info">
+                                <span class="price-current">$10.00 USD</span>
+                                <span class="price-original">$12.00 USD</span>
+                            </div>
+                            <p class="price-label">Standard Price</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Expandable Options -->
+                    <div class="expandable-options">
+                        <div class="options-header">
+                            <span class="header-label"></span>
+                            <div class="header-titles">
+                                <span class="header-title">Size</span>
+                                <span class="header-title">Colour</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 1 -->
+                        <div class="product-row">
+                            <span class="product-label">
+                                <span class="product-number">#1</span>
+                            </span>
+                            <div class="product-selects">
+                                <select class="select-size" aria-label="Select size">
+                                    <option value="s" selected>S</option>
+                                    <option value="m">M</option>
+                                    <option value="l">L</option>
+                                    <option value="xl">XL</option>
+                                </select>
+                                <select class="select-color" aria-label="Select color">
+                                    <option value="colour" selected>colour</option>
+                                    <option value="black">Black</option>
+                                    <option value="white">White</option>
+                                    <option value="blue">Blue</option>
+                                    <option value="red">Red</option>
+                                    <option value="green">Green</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Product 2 -->
+                        <div class="product-row">
+                            <span class="product-label">
+                                <span class="product-number">#2</span>
+                            </span>
+                            <div class="product-selects">
+                                <select class="select-size" aria-label="Select size">
+                                    <option value="s" selected>S</option>
+                                    <option value="m">M</option>
+                                    <option value="l">L</option>
+                                    <option value="xl">XL</option>
+                                </select>
+                                <select class="select-color" aria-label="Select color">
+                                    <option value="colour" selected>colour</option>
+                                    <option value="black">Black</option>
+                                    <option value="white">White</option>
+                                    <option value="blue">Blue</option>
+                                    <option value="red">Red</option>
+                                    <option value="green">Green</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </label>
+
+                <!-- Option 2: 2 Unit (Most Popular) -->
+                <label class="pricing-option popular expanded" data-option="2">
+                    <span class="popular-badge">MOST POPULAR</span>
+                    <input type="radio" name="quantity" value="2" class="radio-input" checked>
+                    <div class="option-content">
+                        <div class="option-left">
+                            <div class="radio-custom"></div>
+                            <div class="option-info">
+                                <span class="option-quantity">2 Unit</span>
+                                <span class="discount-badge">20% Off</span>
+                            </div>
+                        </div>
+                        <div class="option-right">
+                            <div class="price-info">
+                                <span class="price-current">$18.00 USD</span>
+                                <span class="price-original">$24.00 USD</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Expandable Options -->
+                    <div class="expandable-options">
+                        <div class="options-header">
+                            <span class="header-label"></span>
+                            <div class="header-titles">
+                                <span class="header-title">Size</span>
+                                <span class="header-title">Colour</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 1 -->
+                        <div class="product-row">
+                            <span class="product-label">
+                                <span class="product-number">#1</span>
+                            </span>
+                            <div class="product-selects">
+                                <select class="select-size" aria-label="Select size for product 1">
+                                    <option value="s" selected>S</option>
+                                    <option value="m">M</option>
+                                    <option value="l">L</option>
+                                    <option value="xl">XL</option>
+                                </select>
+                                <select class="select-color" aria-label="Select color for product 1">
+                                    <option value="colour" selected>colour</option>
+                                    <option value="black">Black</option>
+                                    <option value="white">White</option>
+                                    <option value="blue">Blue</option>
+                                    <option value="red">Red</option>
+                                    <option value="green">Green</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Product 2 -->
+                        <div class="product-row">
+                            <span class="product-label">
+                                <span class="product-number">#2</span>
+                            </span>
+                            <div class="product-selects">
+                                <select class="select-size" aria-label="Select size for product 2">
+                                    <option value="s" selected>S</option>
+                                    <option value="m">M</option>
+                                    <option value="l">L</option>
+                                    <option value="xl">XL</option>
+                                </select>
+                                <select class="select-color" aria-label="Select color for product 2">
+                                    <option value="colour" selected>colour</option>
+                                    <option value="black">Black</option>
+                                    <option value="white">White</option>
+                                    <option value="blue">Blue</option>
+                                    <option value="red">Red</option>
+                                    <option value="green">Green</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </label>
+
+                <!-- Option 3: 3 Unit -->
+                <label class="pricing-option" data-option="3">
+                    <input type="radio" name="quantity" value="3" class="radio-input">
+                    <div class="option-content">
+                        <div class="option-left">
+                            <div class="radio-custom"></div>
+                            <div class="option-info">
+                                <span class="option-quantity">3 Unit</span>
+                                <span class="discount-badge">30% Off</span>
+                            </div>
+                        </div>
+                        <div class="option-right">
+                            <div class="price-info">
+                                <span class="price-current">$24.00 USD</span>
+                                <span class="price-original">$36.00 USD</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Expandable Options -->
+                    <div class="expandable-options">
+                        <div class="options-header">
+                            <span class="header-label"></span>
+                            <div class="header-titles">
+                                <span class="header-title">Size</span>
+                                <span class="header-title">Colour</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 1 -->
+                        <div class="product-row">
+                            <span class="product-label">
+                                <span class="product-number">#1</span>
+                            </span>
+                            <div class="product-selects">
+                                <select class="select-size" aria-label="Select size for product 1">
+                                    <option value="s" selected>S</option>
+                                    <option value="m">M</option>
+                                    <option value="l">L</option>
+                                    <option value="xl">XL</option>
+                                </select>
+                                <select class="select-color" aria-label="Select color for product 1">
+                                    <option value="colour" selected>colour</option>
+                                    <option value="black">Black</option>
+                                    <option value="white">White</option>
+                                    <option value="blue">Blue</option>
+                                    <option value="red">Red</option>
+                                    <option value="green">Green</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Product 2 -->
+                        <div class="product-row">
+                            <span class="product-label">
+                                <span class="product-number">#2</span>
+                            </span>
+                            <div class="product-selects">
+                                <select class="select-size" aria-label="Select size for product 2">
+                                    <option value="s" selected>S</option>
+                                    <option value="m">M</option>
+                                    <option value="l">L</option>
+                                    <option value="xl">XL</option>
+                                </select>
+                                <select class="select-color" aria-label="Select color for product 2">
+                                    <option value="colour" selected>colour</option>
+                                    <option value="black">Black</option>
+                                    <option value="white">White</option>
+                                    <option value="blue">Blue</option>
+                                    <option value="red">Red</option>
+                                    <option value="green">Green</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </label>
+
+            </div>
+
+            <!-- Footer -->
+            <div class="widget-footer">
+                <div class="delivery-total">
+                    <span class="delivery-text">Free Delivery</span>
+                    <span class="total-text">Total : <span class="total-amount">$18.00 USD</span></span>
+                </div>
+                <button class="add-to-cart-btn">
+                    <svg class="plus-icon" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M8 3V13M3 8H13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                    Add to Cart
+                </button>
+                <p class="powered-by">@ Powered by Pumper</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
